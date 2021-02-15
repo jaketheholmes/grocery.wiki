@@ -9,7 +9,7 @@
 | 5 | User should be able to add item to virtual cart | High | None |
 | 6 | User should be able to checkout from app | High | None |
 | 7 | User should be able to present order confirmation to cashier for pickup | High | None |
-| 8 | User should be able to speak to management if issues occur | Medium | None |
+| 8 | User should be able to speak to management if issues occur (non app related) | Medium | None |
 | 9 | User should be able to report app bugs to dev. team | High | None |
 | 10 | User should be able to receive and redeem coupons through app | Low | None |
 | 11 | User should be able to shop other stores if they wish | High | None |
