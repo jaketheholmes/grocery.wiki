@@ -1,1 +1,3 @@
 # Project Documentation for the Grocery App
+
+[Functional Requirements Document](https://github.com/jaketheholmes/grocery/wiki/Functional-Requirements-Document)
