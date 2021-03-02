@@ -19,6 +19,8 @@
 | 15 | User should be able to change account information as needed | High | None |
 | 16 | User should be able to verify credentials with cashier to pickup order | High | None |
 | 17 | User should be able to shop from app | High | None |
-| 18 | User should be able to pay with cards, gift cards, or coupons/rewards | High | None
+| 18 | User should be able to pay with cards, gift cards, or coupons/rewards | High | None |
+| 19 | User should be able to sign in | High | None | 
+| 20 | User should be able to sign out | High | None |
 
 
